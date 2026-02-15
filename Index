@@ -1,0 +1,30 @@
+# Smart Baking System - Price Calculator
+
+# Fixed prices
+cake_price = 1200        # price per cake
+pizza_price = 800        # price per pizza
+cookies_price = 100      # price per cookie
+
+print("Welcome to Smart Baking System")
+print("----------------------------------")
+
+# User input
+cake_qty = int(input("Enter quantity of Cakes: "))
+pizza_qty = int(input("Enter quantity of Pizzas: "))
+cookies_qty = int(input("Enter quantity of Cookies: "))
+
+# Calculations
+cake_total = cake_qty * cake_price
+pizza_total = pizza_qty * pizza_price
+cookies_total = cookies_qty * cookies_price
+
+grand_total = cake_total + pizza_total + cookies_total
+
+# Output
+print("\n----- Bill Details -----")
+print("Cake Total: Rs", cake_total)
+print("Pizza Total: Rs", pizza_total)
+print("Cookies Total: Rs", cookies_total)
+print("-------------------------")
+print("Grand Total: Rs", grand_total)
+print("Thank you for shopping with Smart Baking System!")
